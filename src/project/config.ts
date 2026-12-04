@@ -5,7 +5,7 @@ export const config: Config = {
     siteURLOrigin: "https://ordsprak.sls.fi",
     projectNameDB: "ordsprak",
     projectId: 5,
-    backendBaseURL: "https://api.sls.fi/digitaledition",
+    backendBaseURL: "https://ordsprak-api.sls.fi/digitaledition",
     alternateFacsimileBaseURL: "",
     i18n: {
       languages: [
