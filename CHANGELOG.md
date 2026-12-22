@@ -8,12 +8,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
-- Disable static collection menu generation.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([18e92f7](https://github.com/slsfi/ordsprak-frontend/commit/18e92f7f8fa1219fd879ec9b23f7d4bd02db0412))
+- Nginx: set real IP from trusted upstream proxy. ([9bf5c58](https://github.com/slsfi/ordsprak-frontend/commit/9bf5c58aaa91f36fe59435a615e63c84ae6add5c))
+- Disable static collection menu generation. ([2c39d64](https://github.com/slsfi/ordsprak-frontend/commit/2c39d64950b4aee3a62b6be63c7939ef600850fe))
+- Lower SSR rate limit limit to 60 requests per minute. ([902631c](https://github.com/slsfi/ordsprak-frontend/commit/902631cdc98d7f95a332bcc1f9344ad6410d1108))
 
 
 
@@ -2216,6 +2220,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/ordsprak-frontend/compare/4.2.3-production.1...4.3.1-production.1
 [4.2.3-production.1]: https://github.com/slsfi/ordsprak-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/ordsprak-frontend/compare/4.1.0-production.1...4.2.1-production.1
 [4.1.0-production.1]: https://github.com/slsfi/ordsprak-frontend/compare/4.0.0-production.1...4.1.0-production.1
